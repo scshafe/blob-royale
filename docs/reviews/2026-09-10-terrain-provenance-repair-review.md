@@ -1,7 +1,7 @@
 ### Assumptions
 
 - This is the independent source/design review for Step 7a in
-  `.claude/plans/2026-09-10-dynamic-arenas-and-combat.md`. Final execution verification remains
+  `docs/plans/2026-09-10-dynamic-arenas-and-combat.md`. Final execution verification remains
   pending and parent-owned. The reviewer ran no builds or tests.
 - ADR-0008 (`docs/architecture/0008-dynamic-arenas-and-combat.md`), sections "Terrain foundation"
   and "Terrain construction provenance repair", governs the contract. No dedicated project
@@ -29,7 +29,7 @@
   `vertex_supported_witness`; ADR-0008, "Terrain foundation").
 - Uncommitted Step 8 projection changes coexist in `src/simulation/terrain_queries.cpp`.
   This review does not approve their reader cutover or inclusion in the geometry repair commit
-  (`.claude/plans/2026-09-10-dynamic-arenas-and-combat.md`, Steps 7a and 8).
+  (`docs/plans/2026-09-10-dynamic-arenas-and-combat.md`, Steps 7a and 8).
 
 ### Alternatives
 
@@ -70,7 +70,7 @@ canonical swept-root/event-order owners remain (`src/simulation/terrain_queries.
 ### What to verify before committing
 
 - The parent records final two-lane and fixed-corpus results required by Step 7a in
-  `.claude/plans/2026-09-10-dynamic-arenas-and-combat.md`. Earlier red/partial diagnostics are
+  `docs/plans/2026-09-10-dynamic-arenas-and-combat.md`. Earlier red/partial diagnostics are
   evidence of diagnosis, not final verification of this patch.
 - The unchanged original inputs and support/recovery assertions remain in
   `tests/unit/simulation/fixtures/terrain_provenance_fixture.hpp` and
@@ -79,7 +79,7 @@ canonical swept-root/event-order owners remain (`src/simulation/terrain_queries.
   cusp, singleton contact, rim-only arcs, and isolated corners.
 - Stage only the prerequisite repair. Step 8 still requires its own complete pre-delegation
   proof, and Step 5 remains the human gate for Phase C
-  (`.claude/plans/2026-09-10-dynamic-arenas-and-combat.md`, Steps 5, 7a, and 8).
+  (`docs/plans/2026-09-10-dynamic-arenas-and-combat.md`, Steps 5, 7a, and 8).
 
 Confidence: medium — the final source is reviewed with no remaining blocker; execution verification is pending.
 

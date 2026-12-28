@@ -5,7 +5,7 @@
 
 ## Context
 
-- Continues the camera follow-up from completed `.claude/plans/2026-09-09-king-of-the-hill-and-race-modes.md`; baseline `d0f0577` includes the final compact hill verification note and is one local documentation commit ahead of the pushed/deployed `b1e80d4`.
+- Continues the camera follow-up from completed `docs/plans/2026-09-09-king-of-the-hill-and-race-modes.md`; baseline `d0f0577` includes the final compact hill verification note and is one local documentation commit ahead of the pushed/deployed `b1e80d4`.
 - The accepted world/viewport contract is `docs/architecture/0004-gameplay-architecture.md`, “World space and the client viewport”; ADR 0007 links it. At baseline `d0f0577`, `SimulationCanvas` fit the entire map, entity renderers multiplied independent scales, and the race renderer separately scaled the canvas.
 - Follow resolves a body using the current session controller identity. The immutable `SimulationSessionIdentity` object changes for every welcome, even when numeric IDs repeat; preserve the viewer's unrelated debug disclosure across reconnects.
 - Chosen first UX: default Follow player; explicit Manual view/Follow player buttons; drag in manual mode and named directional pan buttons. Manual keeps its selected centre through snapshots. WASD/arrows remain steering; camera actions have no gameplay sender. Manual centre stays within map bounds, while the viewport can reveal outside-map background. Strict follow is never edge-clamped.

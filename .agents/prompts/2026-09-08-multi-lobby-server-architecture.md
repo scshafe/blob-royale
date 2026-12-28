@@ -8,7 +8,7 @@ files and the facts you need so you can start from evidence rather than from a t
 ## Who you are and what I want
 
 You are working in `/Users/coleshaffer/Projects/blob-royale`, a C++20 authoritative game server with
-a React client, deployed to a single private host on a tailnet. Read `CLAUDE.md`, the ADRs in
+a React client, deployed to a single private host on a tailnet. Read `AGENTS.md`, the ADRs in
 `docs/architecture/` (0001–0005), and `docs/protocol/v2.md` before proposing anything.
 
 I want three things, in this order, and I want you to **stop after the first two and show me your
@@ -17,7 +17,7 @@ work before you write feature code**.
 1. **An adversarial review** of the lobby and hazard work landed on 2026-09-07 and 2026-09-08.
 2. **A design** for connecting to the server, browsing and joining a lobby, and leaving it — with
    the connection and process architecture treated as the real problem, because it is.
-3. **An implementation plan** in the format of `.claude/plans/`, which I will review before you
+3. **An implementation plan** in the format of `docs/plans/`, which I will review before you
    execute it.
 
 ---
@@ -36,8 +36,8 @@ Recent work you are reviewing, newest first:
 | `042c5c6` | Kind-name grammar unified after existing three times |
 | `d9ea038` | Per-body mass, restitution, and contact size |
 
-Read `.claude/plans/2026-09-07-hazards-and-variable-physics.md` and
-`.claude/plans/2026-09-08-operable-lobby-with-seats.md` — both carry execution notes recording what
+Read `docs/plans/2026-09-07-hazards-and-variable-physics.md` and
+`docs/plans/2026-09-08-operable-lobby-with-seats.md` — both carry execution notes recording what
 was decided and why, including several places the plan was wrong and was amended.
 
 **Be adversarial.** Every agent that worked on this feature found a real defect by being skeptical
@@ -178,7 +178,7 @@ tick-loop decision, the lobby lifecycle, the protocol consequence and its versio
 Part 3, and an explicit list of what you chose not to build. Where a decision could reasonably go
 two ways, give both and recommend one. Then stop.
 
-**Third**, once I have agreed the design, a plan file in `.claude/plans/` following the format of the
+**Third**, once I have agreed the design, a plan file in `docs/plans/` following the format of the
 two already there: atomic steps, each with a `Verify:` command that proves it, and notes recording
 *why* rather than *what*.
 

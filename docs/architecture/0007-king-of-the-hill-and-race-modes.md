@@ -875,7 +875,7 @@ directory counts and remain additional work; `src/gameplay/README.md` gives the 
 * [`../protocol/v2.md`](../protocol/v2.md) -- protocol 2.5's registration procedure.
 * [`../../src/gameplay/README.md`](../../src/gameplay/README.md) -- the `shared/` promotion rule
   applied five times here.
-* [`../../.claude/plans/2026-09-09-king-of-the-hill-and-race-modes.md`](../../.claude/plans/2026-09-09-king-of-the-hill-and-race-modes.md)
+* [`../../docs/plans/2026-09-09-king-of-the-hill-and-race-modes.md`](../../docs/plans/2026-09-09-king-of-the-hill-and-race-modes.md)
   -- the execution plan.
 
 **Amended 2026-09-10 (ADR 0008, plan Step 1):** ADR 0008 is accepted and changes five things here

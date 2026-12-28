@@ -1,7 +1,7 @@
 # Step 15 tactical-profile preflight
 
 Status: read-only preflight findings, not implementation approval or verification evidence.
-Scope: plan `.claude/plans/2026-09-10-dynamic-arenas-and-combat.md`, Step 15, and
+Scope: plan `docs/plans/2026-09-10-dynamic-arenas-and-combat.md`, Step 15, and
 ADR 0008 § “Tactical personalities without a class per mood”. No Phase C work is authorized here.
 Step 14's shared stun/input-lock and input-generation/echo contract is a supplied dependency,
 not a design reopened by this review. No builds or tests were run for this preflight.

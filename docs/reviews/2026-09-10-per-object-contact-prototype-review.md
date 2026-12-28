@@ -12,7 +12,7 @@ does not accept Step 5, adopt the live solver, or certify native performance.
 - The controlling contract is ADR-0008 (dynamic-arenas-and-combat),
   `docs/architecture/0008-dynamic-arenas-and-combat.md` § "Owner clarification during Step 5
   review, 2026-09-10", and Steps 4a, 5, 16, and 18 of
-  `.claude/plans/2026-09-10-dynamic-arenas-and-combat.md`.
+  `docs/plans/2026-09-10-dynamic-arenas-and-combat.md`.
 - The design applies "separation of policy from mechanism" and the single implementation
   constraint recorded in ADR-0004 (gameplay-architecture),
   `docs/architecture/0004-gameplay-architecture.md` § "Context and Problem Statement".

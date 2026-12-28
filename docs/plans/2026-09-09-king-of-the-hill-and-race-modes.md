@@ -27,7 +27,7 @@ Facts the executor needs that the code does not say on its face, all verified in
 - Adding a component kind fires three static asserts in
   `src/protocol/component_encoding_registry.hpp` until its wire encoding exists, so a kind and its
   schema, encoder, and `kV2ComponentKindNames` entry are one commit
-  (`.claude/plans/2026-09-07-hazards-and-variable-physics.md` § "Blockers found on 2026-09-07").
+  (`docs/plans/2026-09-07-hazards-and-variable-physics.md` § "Blockers found on 2026-09-07").
   The client's `entityRendererRegistry.ts` fails the build one regeneration later, not the same one.
 - `kSystemCreatedEntityHeadroom = 1` (`src/simulation/simulation_limits.hpp:83`) and it does not
   move: 19 replay rows hardcode simulation-created ids. The hill takes the one id on its first
@@ -64,7 +64,7 @@ Facts the executor needs that the code does not say on its face, all verified in
   without it.
 - Stage explicit paths, one step per commit with the step name as the subject, execution notes in
   this file for every departure, and every constraint of
-  `.claude/plans/2026-09-06-playable-prototype-tailnet.md` still binds.
+  `docs/plans/2026-09-06-playable-prototype-tailnet.md` still binds.
 
 ## Steps
 

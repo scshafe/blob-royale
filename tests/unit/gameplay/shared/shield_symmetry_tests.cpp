@@ -78,7 +78,7 @@ namespace testing = blob_royale::testing;
 // own this half: its fixture is a sandbox game by construction, a stun cannot be seeded into a
 // world it exposes as `const`, and a cross-mode claim asserted in `unit.controllers` would be
 // absent from the core `unit.gameplay` lane the step's primary gate runs
-// (`.claude/plans/2026-09-10-dynamic-arenas-and-combat.md` Step 18 "Verify"). One argument, two
+// (`docs/plans/2026-09-10-dynamic-arenas-and-combat.md` Step 18 "Verify"). One argument, two
 // homes, split where the evidence is reachable rather than where the words match.
 namespace {
 

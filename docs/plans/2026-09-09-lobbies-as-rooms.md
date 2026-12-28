@@ -8,7 +8,7 @@
 The design is `docs/architecture/0006-lobbies-as-rooms.md` (Proposed; the owner agreed all four
 decisions on 2026-09-09). The findings are `docs/reviews/2026-09-08-lobby-and-hazard-review.md`,
 whose appendix carries three reproduction tests that become regression tests here. This plan also
-executes Steps 6 to 10 of `.claude/plans/2026-09-08-operable-lobby-with-seats.md`, which are struck
+executes Steps 6 to 10 of `docs/plans/2026-09-08-operable-lobby-with-seats.md`, which are struck
 through there and point here.
 
 Facts the executor needs that the code does not say on its face, all verified on 2026-09-09:

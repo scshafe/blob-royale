@@ -2,7 +2,7 @@
 
 # Client camera review, 2026-09-10
 
-Implements `.claude/plans/2026-09-10-client-camera-and-large-map-acceptance.md`
+Implements `docs/plans/2026-09-10-client-camera-and-large-map-acceptance.md`
 against baseline `d0f0577`, following ADR 0004's world/viewport contract.
 This is a local client-only follow-up, not a new deployment or a human playtest.
 

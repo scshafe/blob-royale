@@ -3,7 +3,7 @@
 # Lobby and hazard review, 2026-09-08
 
 Independent review of `d9ea038`, `042c5c6`, `f3628ba`, `3e8d732`, `d41e0c0`, `e2083dc`, and
-`ecc8e95` against the owner's brief (`.claude/prompts/2026-09-08-multi-lobby-server-architecture.md`),
+`ecc8e95` against the owner's brief (`.agents/prompts/2026-09-08-multi-lobby-server-architecture.md`),
 ADRs 0002 to 0005, `docs/protocol/v2.md`, and the two plans that carry the execution notes.
 
 **Headline.** The seat roster is in the right place and the start request cannot fire twice, but

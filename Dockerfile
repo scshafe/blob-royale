@@ -52,7 +52,7 @@ RUN cmake -S . -B /build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILE
 FROM --platform=linux/amd64 ubuntu@sha256:019e8eb29a85e74d64925745884f2ec79aa27e3feab36353d24656f4d6b89467
 
 ARG DEBIAN_FRONTEND=noninteractive
-ARG UBUNTU_SNAPSHOT=20261212T000000Z
+ARG UBUNTU_SNAPSHOT=20261227T000000Z
 
 LABEL org.opencontainers.image.title="Blob Royale server" \
       org.opencontainers.image.description="Authoritative simulation server with its production configuration" \
@@ -75,7 +75,9 @@ RUN sed -i -E \
       install -y --no-install-recommends \
       apt=2.8.4ubuntu0.1 \
       libapt-pkg6.0t64=2.8.4ubuntu0.1 \
-      libc6=2.39-0ubuntu8.13 \
+      login=1:4.13+dfsg1-4ubuntu3.4 \
+      passwd=1:4.13+dfsg1-4ubuntu3.4 \
+      libc6=2.39-0ubuntu8.14 \
       libgcc-s1=14.2.0-4ubuntu2~24.04.2 \
       libstdc++6=14.2.0-4ubuntu2~24.04.2 \
       libboost-json1.83.0=1.83.0-2.1ubuntu3.3 \

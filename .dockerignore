@@ -1,5 +1,7 @@
 .git
 .claude
+.agents
+docs/plans
 out
 frontend-react/node_modules
 frontend-react/dist

@@ -97,12 +97,12 @@ The production host, on-premises location, kernel, container runtime, CPU model,
 
 ## Related
 
-* [`../../.claude/plans/2026-08-04-feature-ready-foundation.md`](../../.claude/plans/2026-08-04-feature-ready-foundation.md) — accepted recovery plan and Linux-authority execution contract.
+* [`../../docs/plans/2026-08-04-feature-ready-foundation.md`](../../docs/plans/2026-08-04-feature-ready-foundation.md) — accepted recovery plan and Linux-authority execution contract.
 * [`../PROJECT_DEEP_DIVE.md`](../PROJECT_DEEP_DIVE.md) — repository-wide evidence for current portability, lifecycle, and exposure defects.
 * [`../../src/application/README.md`](../../src/application/README.md) — current process composition and signal contract.
 * [`../../src/server/README.md`](../../src/server/README.md) — current listener and reverse-proxy trust boundary.
 * [`../operations/linux.md`](../operations/linux.md) — current build, deployment, shutdown, and incident runbook.
-* [`../../.claude/plans/2026-09-06-playable-prototype-tailnet.md`](../../.claude/plans/2026-09-06-playable-prototype-tailnet.md) — accepted plan that observed and verified the deployment-host facts recorded here.
+* [`../../docs/plans/2026-09-06-playable-prototype-tailnet.md`](../../docs/plans/2026-09-06-playable-prototype-tailnet.md) — accepted plan that observed and verified the deployment-host facts recorded here.
 
 **Amended 2026-09-06:** The deployment host, supervisor, listener binding, and TLS boundary that
 this ADR left open are now observed on `cole-ubuntu-pc` and recorded in the contract table, threat

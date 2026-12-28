@@ -3,7 +3,7 @@
 # Hill and race review, 2026-09-09
 
 Independent source review against `docs/architecture/0007-king-of-the-hill-and-race-modes.md`
-and `.claude/plans/2026-09-09-king-of-the-hill-and-race-modes.md`. The review passes cover:
+and `docs/plans/2026-09-09-king-of-the-hill-and-race-modes.md`. The review passes cover:
 
 - **Steps 16–17:** the initially uncommitted client course renderer, HUD, results selectors, racer controller,
   and their tests against `cd5d90ff2077ccd499d9d486c874a304b5070e75`.
@@ -330,7 +330,7 @@ completed source/verification review.
 
 - `docs/architecture/0007-king-of-the-hill-and-race-modes.md`: shared respawn, hill scoring,
   race returns/objectives, client, and bots.
-- `.claude/plans/2026-09-09-king-of-the-hill-and-race-modes.md`: Steps 1–17 and verification gates.
+- `docs/plans/2026-09-09-king-of-the-hill-and-race-modes.md`: Steps 1–17 and verification gates.
 - Source and test positions cited above; server finding positions are pinned to `cd5d90f`.
 
 Confidence: medium — scoped source, documentation, and all fresh local verification evidence support approval; deployment validation is excluded.

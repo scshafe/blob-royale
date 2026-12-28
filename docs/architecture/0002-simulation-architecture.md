@@ -87,7 +87,7 @@ flowchart TD
   simulation, and only that thread drains the mailbox into the tick's `InputBatch`.
 * `CommandSink` is the mailbox's write-only capability, not ambient authority: it submits commands
   and does nothing else. It grants no world read, no lifecycle transition, and no reference to
-  `GameSimulation` or `SimulationRuntime` (`.claude/plans/2026-09-06-playable-prototype-tailnet.md`
+  `GameSimulation` or `SimulationRuntime` (`docs/plans/2026-09-06-playable-prototype-tailnet.md`
   § "Execution constraints").
 * `SnapshotPublication` owns an atomically replaced `shared_ptr<const WorldSnapshot>`. Readers retain immutable snapshots; they never lock or traverse the mutable world.
 * `GameSimulation` owns `GameWorld` and `SpatialGrid` and holds the injected `GameMode` for its
@@ -284,8 +284,8 @@ Rejected. More locks do not create an ownership model and would keep network, li
 * [`../../src/simulation/README.md`](../../src/simulation/README.md) — current deterministic domain contract.
 * [`../../src/runtime/README.md`](../../src/runtime/README.md) — current single-writer lifecycle and publication contract.
 * [`../../src/observability/README.md`](../../src/observability/README.md) — current structured event boundary.
-* [`../../.claude/plans/2026-08-04-feature-ready-foundation.md`](../../.claude/plans/2026-08-04-feature-ready-foundation.md) — accepted migration and verification sequence.
-* [`../../.claude/plans/2026-09-06-playable-prototype-tailnet.md`](../../.claude/plans/2026-09-06-playable-prototype-tailnet.md) — accepted plan; its execution constraints fix the single-writer and write-only command-sink boundary.
+* [`../../docs/plans/2026-08-04-feature-ready-foundation.md`](../../docs/plans/2026-08-04-feature-ready-foundation.md) — accepted migration and verification sequence.
+* [`../../docs/plans/2026-09-06-playable-prototype-tailnet.md`](../../docs/plans/2026-09-06-playable-prototype-tailnet.md) — accepted plan; its execution constraints fix the single-writer and write-only command-sink boundary.
 
 **Amended 2026-09-06:** The project owner requires an extensible game framework — multiple game
 modes with their own objectives and maps, many entity kinds, mechanics added by creating a file and

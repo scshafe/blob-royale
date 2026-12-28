@@ -845,7 +845,7 @@ and explicit switching between manual and follow. Cropping known, validated offs
 is presentation, not missing simulation state.
 
 Execution and exact verification scope are tracked in
-`.claude/plans/2026-09-10-client-camera-and-large-map-acceptance.md`. This local implementation does
+`docs/plans/2026-09-10-client-camera-and-large-map-acceptance.md`. This local implementation does
 not relabel the earlier compact hill deployment or its human-play follow-ups as camera-tested.
 
 ### Commands
@@ -1040,7 +1040,7 @@ what fixtures use, and it is still hosted outside the tick like every other cont
 ### Snapshots and protocol shape
 
 Names only; the wire contract is protocol v2, a separate specification
-(`.claude/plans/2026-09-06-playable-prototype-tailnet.md` Step 13).
+(`docs/plans/2026-09-06-playable-prototype-tailnet.md` Step 13).
 
 `WorldSnapshot` is still one complete immutable copy taken after a committed tick, and it gains two
 things: entities with their components by kind, and a generic match section.
@@ -1413,7 +1413,7 @@ plus registration" or names the missing seam honestly.
   contract that will own `GameWorld`, the component stores, the kernel, and the stage seams.
 * [`../../src/server/README.md`](../../src/server/README.md) — the read-only transport boundary that
   gains a write-only `CommandSink&` and nothing else.
-* [`../../.claude/plans/2026-09-06-playable-prototype-tailnet.md`](../../.claude/plans/2026-09-06-playable-prototype-tailnet.md) — accepted execution constraints, and Steps 14 through 21, which implement this framework.
+* [`../../docs/plans/2026-09-06-playable-prototype-tailnet.md`](../../docs/plans/2026-09-06-playable-prototype-tailnet.md) — accepted execution constraints, and Steps 14 through 21, which implement this framework.
 
 **Amended 2026-09-06:** Versioning discipline is fail-closed rather than ignore-and-continue. An
 ignored component kind is an entity a player cannot see but can still collide with, and an ignored

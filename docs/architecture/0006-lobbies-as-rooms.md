@@ -2,7 +2,7 @@
 
 # 6. Host several lobbies as rooms behind one listener
 
-* **Status:** Accepted. Drafted 2026-09-08; the owner agreed all four decisions on 2026-09-09; accepted 2026-09-09 at Step 17 of `.claude/plans/2026-09-09-lobbies-as-rooms.md`, with Steps 1 to 16 of that plan built and verified. Where the built thing departs from the text below, a dated amendment says so beside the text it amends; the decisions are otherwise left as agreed.
+* **Status:** Accepted. Drafted 2026-09-08; the owner agreed all four decisions on 2026-09-09; accepted 2026-09-09 at Step 17 of `docs/plans/2026-09-09-lobbies-as-rooms.md`, with Steps 1 to 16 of that plan built and verified. Where the built thing departs from the text below, a dated amendment says so beside the text it amends; the decisions are otherwise left as agreed.
 * **Date:** 2026-09-08
 * **Deciders:** Project owner
 
@@ -482,7 +482,7 @@ need fixing under it.
 * [`../protocol/v2.md`](../protocol/v2.md) — the contract this amends at 2.4.
 * [`../reviews/2026-09-08-lobby-and-hazard-review.md`](../reviews/2026-09-08-lobby-and-hazard-review.md)
   — the findings this design closes.
-* [`../../.claude/prompts/2026-09-08-multi-lobby-server-architecture.md`](../../.claude/prompts/2026-09-08-multi-lobby-server-architecture.md)
+* [`../../.agents/prompts/2026-09-08-multi-lobby-server-architecture.md`](../../.agents/prompts/2026-09-08-multi-lobby-server-architecture.md)
   — the brief.
 
 ## Amendment — historical royale benchmark input, 2026-09-10

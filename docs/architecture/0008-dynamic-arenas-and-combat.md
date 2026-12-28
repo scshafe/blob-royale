@@ -16,7 +16,7 @@ not parallel hill/race physics, a class per bot mood, or client-only rule change
 The camera follow-up is implemented locally at the baseline. This design does not imply its
 deployment, completion of human playtesting, or authorization to change the live hill server.
 The executable sequence is
-`.claude/plans/2026-09-10-dynamic-arenas-and-combat.md`.
+`docs/plans/2026-09-10-dynamic-arenas-and-combat.md`.
 
 ## Owner decisions
 

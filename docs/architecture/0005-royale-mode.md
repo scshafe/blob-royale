@@ -16,7 +16,7 @@ example it uses to prove those interfaces and defines none of its rules. `GameSi
 takes a validated `InputBatch` and `docs/architecture/0003-deterministic-simulation-contract.md`
 § "Canonical tick" applies it at phase 0 and applies drag at phase 1, but nothing writes a thrust
 into an acceleration, nothing shrinks a circle, and nothing decides a match.
-`.claude/plans/2026-09-06-playable-prototype-tailnet.md` § "Execution constraints" accepts a thrust,
+`docs/plans/2026-09-06-playable-prototype-tailnet.md` § "Execution constraints" accepts a thrust,
 drag, and shrinking-zone core loop on plan approval and requires this ADR as Step 12.
 
 Two questions are open. The first is what the smallest playable game is on the accepted physics:
@@ -853,7 +853,7 @@ discharged by the framework, not by this game.
   implements: components and stores, the staged tick, world events, contact rules, `GameMode`,
   `SpawnPolicy`, `MatchObjective`, maps, commands, controllers, snapshots, and the determinism
   obligations that bind mode code.
-* [`../../.claude/plans/2026-09-06-playable-prototype-tailnet.md`](../../.claude/plans/2026-09-06-playable-prototype-tailnet.md)
+* [`../../docs/plans/2026-09-06-playable-prototype-tailnet.md`](../../docs/plans/2026-09-06-playable-prototype-tailnet.md)
   — accepted execution constraints, Step 12 which accepts this ADR, Step 21 which implements the
   mode and the replay suite, Step 25 which wires `[match]`, `[royale]`, and the map, and Step 31
   which deploys them.

@@ -572,8 +572,8 @@ These are seams in the pure-function and phase boundaries, not plugin registries
 * [`0004-gameplay-architecture.md`](0004-gameplay-architecture.md) — the framework this contract places: component stores, `GameWorld`, the hook stages, `InputBatch` and `EntityIdReservation`, `SpawnPolicy`, the `ContactRuleTable`, `GameMode`, and the determinism obligations every system inherits.
 * [`0005-royale-mode.md`](0005-royale-mode.md) — the first mode's rules — safe zone, elimination and placement, spawning, match phases, and configuration — which this contract places and never restates.
 * [`../PROJECT_DEEP_DIVE.md`](../PROJECT_DEEP_DIVE.md) — evidence for prototype timing, collision, spatial-index, and fixture defects.
-* [`../../.claude/plans/2026-08-04-feature-ready-foundation.md`](../../.claude/plans/2026-08-04-feature-ready-foundation.md) — accepted migration order and Steps 10–15 requirements.
-* [`../../.claude/plans/2026-09-06-playable-prototype-tailnet.md`](../../.claude/plans/2026-09-06-playable-prototype-tailnet.md) — accepted plan; Step 13 records this amendment and Steps 15 through 19 implement it.
+* [`../../docs/plans/2026-08-04-feature-ready-foundation.md`](../../docs/plans/2026-08-04-feature-ready-foundation.md) — accepted migration order and Steps 10–15 requirements.
+* [`../../docs/plans/2026-09-06-playable-prototype-tailnet.md`](../../docs/plans/2026-09-06-playable-prototype-tailnet.md) — accepted plan; Step 13 records this amendment and Steps 15 through 19 implement it.
 
 **Amended 2026-09-06:** Phase 10 applies `DespawnEvent` roster removals before it validates, not
 after. An entity that a system both pushes out of bounds and marks for removal in one tick is a

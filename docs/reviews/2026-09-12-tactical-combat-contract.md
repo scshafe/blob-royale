@@ -11,7 +11,7 @@ Everything here is buildable from published state under the owner decision recor
 a gameplay dependency from controllers, or a new command kind.
 
 **The four named personalities are Step 22c**, split out here. Why is in
-[the plan](../../.claude/plans/2026-09-10-dynamic-arenas-and-combat.md) and in § "What this step
+[the plan](../../docs/plans/2026-09-10-dynamic-arenas-and-combat.md) and in § "What this step
 deliberately does not do" below.
 
 ## What makes this step worth building
